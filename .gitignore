@@ -1,0 +1,63 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Dependency directories
+.pnp.*
+.pnpm-store/
+
+# Build / output
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+storybook-static/
+.cache/
+.parcel-cache/
+.next/
+.rollup.cache/
+
+# Runtime files
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Environment files (keep example files)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.iml
+
+# TypeScript
+*.tsbuildinfo
+
+# Packaging
+*.tgz
+
+# SSL / keys
+*.pem
+*.key
+
+# Misc
+bower_components/
